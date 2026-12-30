@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Chef" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:windowSplashScreenBackground">@color/icon_background</item>
+    </style>
+    <color name="window">#FFFFFF</color>
+    <color name="icon_background">#431A54</color>
+</resources>

@@ -1,0 +1,807 @@
+[
+  {
+    "id": "tomato-pasta",
+    "title": "Tomato garlic pasta",
+    "servings": 2,
+    "summary": "A slow-simmered sauce, ready the moment the pasta is.",
+    "ingredients": [
+      { "name": "spaghetti", "amount": 200, "unit": "g", "uses": ["pasta"] },
+      { "name": "chopped tomatoes", "amount": 400, "unit": "g", "note": "tinned", "uses": ["tinned tomatoes", "tomatoes"] },
+      { "name": "garlic cloves", "amount": 4, "uses": ["garlic"] },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "parmesan", "amount": 40, "unit": "g", "note": "grated", "uses": ["parmesan", "cheese"], "optional": true },
+      { "name": "salt", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "slice", "title": "Garlic", "say": "Peel the garlic and slice it thinly.", "seconds": 180, "anytime": true },
+      { "id": "fry", "title": "Fry garlic", "say": "Warm the olive oil in a wide pan over medium-low heat. Add the garlic and stir until it smells sweet, without browning.", "seconds": 120, "after": ["slice"] },
+      { "id": "tomatoes", "title": "Add tomatoes", "say": "Add the tomatoes and a good pinch of salt. Bring to a gentle bubble.", "seconds": 90, "after": ["fry"] },
+      { "id": "simmer", "title": "Sauce", "say": "Let the sauce simmer uncovered.", "seconds": 960, "handsOn": false, "timer": true, "after": ["tomatoes"], "doneWhen": "The sauce is thick enough to leave a trail behind the spoon.", "onDone": "Turn the sauce down to its lowest heat.", "moreSeconds": 180 },
+      { "id": "fill", "title": "Pasta water", "say": "Fill a large pot with water, salt it well, cover it and put it on high heat.", "seconds": 120 },
+      { "id": "boil", "title": "Water", "say": "Let the water come to the boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["fill"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Add the pasta to the boiling water and stir so it doesn't stick.", "seconds": 60, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta cook.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite.", "onDone": "Save a mug of the cooking water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "toss", "title": "Toss", "say": "Toss the pasta in the sauce with a splash of the cooking water. Top with parmesan and serve.", "seconds": 120, "after": ["pasta", "simmer"] }
+    ]
+  },
+  {
+    "id": "chicken-rice",
+    "title": "Roast chicken, rice and beans",
+    "servings": 4,
+    "summary": "Three pans, one finish time. The companion keeps track of all of them.",
+    "ingredients": [
+      { "name": "chicken thighs", "amount": 8, "note": "bone in, skin on", "uses": ["chicken"] },
+      { "name": "long-grain rice", "amount": 300, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 600, "unit": "ml", "uses": ["water"] },
+      { "name": "green beans", "amount": 400, "unit": "g", "uses": ["green beans"] },
+      { "name": "butter", "amount": 30, "unit": "g", "uses": ["butter"] },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "smoked paprika", "amount": 2, "unit": "tsp", "uses": ["paprika"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 220 degrees Celsius, or 425 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "season", "title": "Season chicken", "say": "Pat the chicken dry and rub it with the oil, paprika, salt and pepper. Lay it skin side up on a tray, then wash your hands.", "seconds": 300, "anytime": true },
+      { "id": "chicken-in", "title": "Chicken in", "say": "Put the chicken in the oven.", "seconds": 30, "after": ["preheat", "season"] },
+      { "id": "roast", "title": "Chicken", "say": "Let the chicken roast.", "seconds": 2100, "handsOn": false, "timer": true, "after": ["chicken-in"], "doneWhen": "The thickest part, away from the bone, reads at least 74 degrees Celsius, or 165 Fahrenheit.", "onDone": "Take the chicken out of the oven.", "moreSeconds": 300 },
+      { "id": "rest", "title": "Chicken resting", "say": "Let the chicken rest.", "seconds": 300, "handsOn": false, "timer": true, "after": ["roast"] },
+      { "id": "trim", "title": "Trim beans", "say": "Trim the ends off the green beans.", "seconds": 240, "anytime": true },
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "beans", "title": "Beans", "say": "Melt the butter in a pan over medium-high heat and cook the beans, tossing often.", "seconds": 420, "timer": true, "after": ["trim"], "doneWhen": "The beans are bright green and just tender.", "onDone": "Take the beans off the heat." },
+      { "id": "serve", "title": "Serve", "say": "Fluff the rice with a fork and serve it with the chicken and beans.", "seconds": 90, "after": ["rest", "rice-rest", "beans"] }
+    ]
+  },
+  {
+    "id": "salmon-potatoes",
+    "title": "Salmon with crispy potatoes",
+    "servings": 2,
+    "summary": "One tray. The potatoes get a head start, the salmon joins later.",
+    "ingredients": [
+      { "name": "salmon fillets", "amount": 2, "uses": ["salmon", "white fish"] },
+      { "name": "small potatoes", "amount": 500, "unit": "g", "uses": ["potatoes"] },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "lemon", "amount": 1, "uses": ["lemons"], "optional": true },
+      { "name": "plain yoghurt", "amount": 100, "unit": "g", "uses": ["yoghurt", "sour cream"], "optional": true },
+      { "name": "dill", "note": "a small handful", "uses": ["dill", "parsley"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 220 degrees Celsius, or 425 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "cut", "title": "Cut potatoes", "say": "Halve the potatoes and toss them on a tray with the oil, salt and pepper, cut side down.", "seconds": 360, "anytime": true },
+      { "id": "potatoes-in", "title": "Potatoes in", "say": "Put the potatoes in the oven.", "seconds": 30, "after": ["preheat", "cut"] },
+      { "id": "potatoes", "title": "Potatoes", "say": "Let the potatoes roast on their own first.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["potatoes-in"], "doneWhen": "The potatoes are golden underneath.", "moreSeconds": 300 },
+      { "id": "sauce", "title": "Yoghurt sauce", "say": "If you have yoghurt, stir in the chopped dill, half the lemon's juice and a pinch of salt. If not, skip this.", "seconds": 180, "anytime": true },
+      { "id": "season", "title": "Season salmon", "say": "Pat the salmon dry and season it with salt and pepper. Wash your hands afterwards.", "seconds": 90 },
+      { "id": "salmon-in", "title": "Salmon in", "say": "Push the potatoes to one side, lay the salmon on the tray and put it back in the oven.", "seconds": 60, "after": ["potatoes", "season"] },
+      { "id": "salmon", "title": "Salmon", "say": "Let the salmon cook with the potatoes.", "seconds": 720, "handsOn": false, "timer": true, "after": ["salmon-in"], "doneWhen": "The thickest part flakes easily and reads at least 63 degrees Celsius, or 145 Fahrenheit.", "onDone": "Take the tray out of the oven." },
+      { "id": "serve", "title": "Serve", "say": "Serve the salmon and potatoes, with the yoghurt sauce and the rest of the lemon if you have them.", "seconds": 60, "after": ["salmon", "sauce"] }
+    ]
+  },
+  {
+    "id": "lentil-soup",
+    "title": "Red lentil soup",
+    "servings": 4,
+    "summary": "Some chopping and stirring, then it looks after itself.",
+    "ingredients": [
+      { "name": "red lentils", "amount": 250, "unit": "g", "uses": ["red lentils"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "carrots", "amount": 2, "uses": ["carrots"], "optional": true },
+      { "name": "garlic cloves", "amount": 3, "uses": ["garlic"], "optional": true },
+      { "name": "ground cumin", "amount": 2, "unit": "tsp", "uses": ["cumin", "curry powder", "paprika"], "optional": true },
+      { "name": "vegetable stock", "amount": 1200, "unit": "ml", "uses": ["stock", "water"] },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "lemon", "amount": 1, "uses": ["lemons"], "optional": true },
+      { "name": "salt", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Finely chop the onion, and the carrots and garlic if you have them.", "seconds": 420 },
+      { "id": "soften", "title": "Onions", "say": "Warm the oil in a large pot over medium heat. Add the onion and carrots and stir now and then.", "seconds": 420, "timer": true, "after": ["chop"], "doneWhen": "The onion is soft and see-through." },
+      { "id": "spice", "title": "Garlic and cumin", "say": "Stir in the garlic and cumin if you have them, until they smell good, about a minute.", "seconds": 60, "after": ["soften"] },
+      { "id": "stock", "title": "Lentils in", "say": "Rinse the lentils and add them with the stock. Bring to the boil, then turn down to a simmer and half cover the pot.", "seconds": 300, "after": ["spice"] },
+      { "id": "simmer", "title": "Soup", "say": "Let the soup simmer. Stir it if you walk past.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["stock"], "doneWhen": "The lentils have collapsed and any carrots are soft.", "onDone": "Take the soup off the heat.", "moreSeconds": 300 },
+      { "id": "finish", "title": "Finish", "say": "Blend the soup or leave it chunky. Stir in the lemon juice, taste it, add salt if it needs some, and serve.", "seconds": 180, "after": ["simmer"] }
+    ]
+  },
+  {
+    "id": "omelette",
+    "title": "Cheese omelette",
+    "servings": 1,
+    "summary": "Quick, with a short timer where it matters.",
+    "ingredients": [
+      { "name": "eggs", "amount": 3, "uses": ["eggs"] },
+      { "name": "butter", "amount": 15, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "cheddar", "amount": 30, "unit": "g", "note": "grated", "uses": ["cheese", "feta", "mozzarella"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "beat", "title": "Beat eggs", "say": "Beat the eggs with a pinch of salt and pepper until no streaks remain.", "seconds": 60 },
+      { "id": "butter", "title": "Melt butter", "say": "Heat the butter in a non-stick pan over medium heat until it foams. With oil, wait until it runs easily.", "seconds": 60, "after": ["beat"] },
+      { "id": "set", "title": "Eggs", "say": "Pour in the eggs. Pull the edges to the middle as they set and let the runny egg fill the gaps.", "seconds": 90, "timer": true, "after": ["butter"], "doneWhen": "There is no liquid egg left on top.", "onDone": "Scatter over the cheese.", "moreSeconds": 30 },
+      { "id": "fold", "title": "Fold", "say": "Fold the omelette in half, slide it onto a plate and eat it right away.", "seconds": 30, "after": ["set"] }
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "title": "Eggs in tomato sauce",
+    "servings": 2,
+    "summary": "One pan, straight to the table.",
+    "ingredients": [
+      { "name": "eggs", "amount": 4, "uses": ["eggs"] },
+      { "name": "chopped tomatoes", "amount": 400, "unit": "g", "uses": ["tinned tomatoes", "tomatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "pepper", "amount": 1, "uses": ["peppers"], "optional": true },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"], "optional": true },
+      { "name": "ground cumin", "amount": 1, "unit": "tsp", "uses": ["cumin", "curry powder", "paprika"], "optional": true },
+      { "name": "feta", "amount": 50, "unit": "g", "note": "crumbled", "uses": ["feta"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Slice the onion, and the pepper if you have one. Finely chop the garlic, and the tomatoes if they are fresh.", "seconds": 300 },
+      { "id": "soften", "title": "Onion and pepper", "say": "Warm the oil in a wide pan over medium heat and cook the onion and pepper, stirring now and then.", "seconds": 480, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "spice", "title": "Garlic and cumin", "say": "Stir in the garlic and cumin for a minute if you have them, then add the tomatoes with some salt and pepper.", "seconds": 90, "after": ["soften"] },
+      { "id": "sauce", "title": "Sauce", "say": "Let the sauce bubble gently.", "seconds": 600, "handsOn": false, "timer": true, "after": ["spice"], "doneWhen": "A spoon dragged through leaves a trail for a moment." },
+      { "id": "eggs-in", "title": "Eggs in", "say": "Make four hollows in the sauce, crack an egg into each and cover the pan.", "seconds": 90, "after": ["sauce"] },
+      { "id": "eggs", "title": "Eggs", "say": "Leave the eggs covered on low heat.", "seconds": 360, "handsOn": false, "timer": true, "after": ["eggs-in"], "doneWhen": "The whites are set all the way through.", "onDone": "Take the pan off the heat.", "moreSeconds": 60 },
+      { "id": "serve", "title": "Serve", "say": "Crumble over the feta if you have it, and eat from the pan.", "seconds": 60, "after": ["eggs"] }
+    ]
+  },
+  {
+    "id": "stir-fry",
+    "title": "Vegetable stir-fry with rice",
+    "servings": 2,
+    "summary": "Any crisp vegetables will do. Chop first, then it goes fast.",
+    "ingredients": [
+      { "name": "long-grain rice", "amount": 150, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 300, "unit": "ml", "uses": ["water"] },
+      { "name": "broccoli", "amount": 200, "unit": "g", "uses": ["broccoli", "green beans", "cabbage", "courgettes"] },
+      { "name": "carrots", "amount": 2, "uses": ["carrots", "peppers"] },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"] },
+      { "name": "soy sauce", "amount": 3, "unit": "tbsp", "uses": ["soy sauce"] },
+      { "name": "ginger", "note": "a thumb-sized piece", "uses": ["ginger"], "optional": true },
+      { "name": "eggs", "amount": 2, "uses": ["eggs"], "optional": true },
+      { "name": "vegetable oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] }
+    ],
+    "steps": [
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "chop", "title": "Chop", "say": "Cut the vegetables into thin, bite-sized pieces. Finely chop the garlic and ginger.", "seconds": 480, "anytime": true },
+      { "id": "hot", "title": "Heat the pan", "say": "Heat the oil in your widest pan over high heat until it shimmers.", "seconds": 90, "after": ["chop"] },
+      { "id": "fry", "title": "Vegetables", "say": "Add the vegetables and keep them moving.", "seconds": 300, "after": ["hot"], "timer": true, "doneWhen": "They are bright and just tender.", "moreSeconds": 60 },
+      { "id": "sauce", "title": "Garlic and soy", "say": "Stir in the garlic and ginger for half a minute, then the soy sauce. If you use eggs, push everything aside and scramble them in the gap until set.", "seconds": 120, "after": ["fry"] },
+      { "id": "serve", "title": "Serve", "say": "Fluff the rice and serve the vegetables on top.", "seconds": 60, "after": ["sauce", "rice-rest"] }
+    ]
+  },
+  {
+    "id": "chicken-curry",
+    "title": "Coconut chicken curry",
+    "servings": 4,
+    "summary": "Simmers by itself while the rice cooks.",
+    "ingredients": [
+      { "name": "chicken", "amount": 600, "unit": "g", "note": "boneless, in bite-sized pieces", "uses": ["chicken"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "garlic cloves", "amount": 3, "uses": ["garlic"] },
+      { "name": "curry powder", "amount": 2, "unit": "tbsp", "uses": ["curry powder"] },
+      { "name": "coconut milk", "amount": 400, "unit": "ml", "uses": ["coconut milk", "cream"] },
+      { "name": "ginger", "note": "a thumb-sized piece", "uses": ["ginger"], "optional": true },
+      { "name": "spinach", "amount": 100, "unit": "g", "uses": ["spinach"], "optional": true },
+      { "name": "long-grain rice", "amount": 300, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 600, "unit": "ml", "uses": ["water"] },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop onion", "say": "Finely chop the onion, garlic and ginger.", "seconds": 300 },
+      { "id": "cut", "title": "Cut chicken", "say": "Cut the chicken into bite-sized pieces and season it. Wash the board, the knife and your hands.", "seconds": 300, "after": ["chop"] },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a wide pot over medium heat and cook the onion.", "seconds": 420, "after": ["chop", "cut"], "timer": true, "doneWhen": "The onion is soft and golden." },
+      { "id": "spice", "title": "Spices", "say": "Stir in the garlic, ginger and curry powder for a minute.", "seconds": 60, "after": ["soften"] },
+      { "id": "chicken-in", "title": "Chicken in", "say": "Add the chicken and turn it until no raw pink shows outside. Pour in the coconut milk and bring it to a simmer.", "seconds": 360, "after": ["spice"] },
+      { "id": "simmer", "title": "Curry", "say": "Let the curry simmer gently.", "seconds": 900, "handsOn": false, "timer": true, "after": ["chicken-in"], "doneWhen": "The biggest piece of chicken reads at least 74 degrees Celsius, or 165 Fahrenheit, with no pink inside.", "onDone": "Turn off the heat. Stir in the spinach if you have it.", "moreSeconds": 180 },
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "serve", "title": "Serve", "say": "Taste the curry for salt, fluff the rice and serve.", "seconds": 90, "after": ["simmer", "rice-rest"] }
+    ]
+  },
+  {
+    "id": "bolognese",
+    "title": "Spaghetti bolognese",
+    "servings": 4,
+    "summary": "Slow sauce, little work.",
+    "ingredients": [
+      { "name": "minced beef", "amount": 500, "unit": "g", "uses": ["minced beef"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "carrots", "amount": 1, "uses": ["carrots", "celery"], "optional": true },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"], "optional": true },
+      { "name": "chopped tomatoes", "amount": 800, "unit": "g", "uses": ["tinned tomatoes", "tomatoes"] },
+      { "name": "spaghetti", "amount": 400, "unit": "g", "uses": ["pasta"] },
+      { "name": "parmesan", "amount": 40, "unit": "g", "note": "grated", "uses": ["parmesan", "cheese"], "optional": true },
+      { "name": "olive oil", "amount": 1, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Finely chop the onion, and the carrot and garlic if you have them. Chop the tomatoes too if they are fresh.", "seconds": 360 },
+      { "id": "soften", "title": "Onion and carrot", "say": "Warm the oil in a wide pot over medium heat and cook the onion and carrot.", "seconds": 420, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "brown", "title": "Beef", "say": "Turn the heat up, add the beef and break it up as it browns. Stir in the garlic at the end.", "seconds": 480, "after": ["soften"], "timer": true, "doneWhen": "No pink is left and the bottom of the pot is browned." },
+      { "id": "tomatoes", "title": "Tomatoes in", "say": "Add the tomatoes, salt and pepper. Bring it to a simmer and half cover the pot.", "seconds": 180, "after": ["brown"] },
+      { "id": "simmer", "title": "Sauce", "say": "Let the sauce simmer. Stir it now and then.", "seconds": 1800, "handsOn": false, "timer": true, "after": ["tomatoes"], "doneWhen": "The sauce is thick and no longer watery.", "onDone": "Turn off the heat under the sauce.", "moreSeconds": 300 },
+      { "id": "water", "title": "Water on", "say": "Put a large pot of salted water on high heat.", "seconds": 60 },
+      { "id": "boil", "title": "Pasta water", "say": "Wait for the water to boil.", "seconds": 600, "handsOn": false, "timer": true, "after": ["water"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Put the pasta in the boiling water and stir it once so it doesn't stick.", "seconds": 30, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite. The packet time is a good guide.", "onDone": "Save a cup of the water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "serve", "title": "Serve", "say": "Toss the pasta with the sauce, loosen it with a little pasta water, and top with cheese.", "seconds": 120, "after": ["simmer", "pasta"] }
+    ]
+  },
+  {
+    "id": "potato-omelette",
+    "title": "Potato and onion omelette",
+    "servings": 3,
+    "summary": "Potatoes, onions and eggs. Good hot or cold.",
+    "ingredients": [
+      { "name": "potatoes", "amount": 500, "unit": "g", "uses": ["potatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "eggs", "amount": 6, "uses": ["eggs"] },
+      { "name": "olive oil", "amount": 4, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "slice", "title": "Slice", "say": "Peel the potatoes. Slice the potatoes and onion thinly.", "seconds": 480 },
+      { "id": "soften", "title": "Potatoes", "say": "Warm the oil in a non-stick pan over medium heat. Cook the potatoes and onion with some salt, turning them gently now and then.", "seconds": 1200, "after": ["slice"], "timer": true, "doneWhen": "A knife goes through the potatoes easily.", "moreSeconds": 180 },
+      { "id": "beat", "title": "Beat eggs", "say": "Beat the eggs with salt and pepper, then stir in the hot potatoes and onion.", "seconds": 120, "after": ["soften"] },
+      { "id": "first", "title": "First side", "say": "Pour everything back into the pan and leave it on medium-low heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["beat"], "doneWhen": "The edges are set and only the middle still wobbles.", "moreSeconds": 60 },
+      { "id": "flip", "title": "Flip", "say": "Put a plate over the pan, turn both over together, and slide the omelette back in. Use a cloth and keep the oil away from your arm.", "seconds": 60, "after": ["first"] },
+      { "id": "second", "title": "Second side", "say": "Leave it to finish.", "seconds": 240, "handsOn": false, "timer": true, "after": ["flip"], "doneWhen": "The middle is firm when you press it.", "onDone": "Slide the omelette onto a plate.", "moreSeconds": 60 },
+      { "id": "serve", "title": "Serve", "say": "Let it cool for a few minutes, then cut it into wedges.", "seconds": 120, "after": ["second"] }
+    ]
+  },
+  {
+    "id": "mushroom-pasta",
+    "title": "Creamy mushroom pasta",
+    "servings": 2,
+    "summary": "Ready in the time the pasta takes.",
+    "ingredients": [
+      { "name": "pasta", "amount": 200, "unit": "g", "uses": ["pasta"] },
+      { "name": "mushrooms", "amount": 250, "unit": "g", "uses": ["mushrooms"] },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"] },
+      { "name": "cream", "amount": 100, "unit": "ml", "uses": ["cream", "sour cream"] },
+      { "name": "butter", "amount": 20, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "parmesan", "amount": 30, "unit": "g", "note": "grated", "uses": ["parmesan", "cheese"], "optional": true },
+      { "name": "parsley", "uses": ["parsley"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "water", "title": "Water on", "say": "Put a large pot of salted water on high heat.", "seconds": 60 },
+      { "id": "boil", "title": "Pasta water", "say": "Wait for the water to boil.", "seconds": 600, "handsOn": false, "timer": true, "after": ["water"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "slice", "title": "Slice", "say": "Slice the mushrooms and finely chop the garlic.", "seconds": 240, "anytime": true },
+      { "id": "fry", "title": "Mushrooms", "say": "Melt the butter in a wide pan over high heat. Add the mushrooms and leave them alone for a minute at a time.", "seconds": 480, "after": ["slice"], "timer": true, "doneWhen": "The mushrooms are browned and the pan is dry." },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Put the pasta in the boiling water and stir it once so it doesn't stick.", "seconds": 30, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite. The packet time is a good guide.", "onDone": "Save a cup of the water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "cream", "title": "Cream in", "say": "Turn the heat down. Stir in the garlic for half a minute, then the cream, salt and plenty of pepper.", "seconds": 120, "after": ["fry"] },
+      { "id": "serve", "title": "Serve", "say": "Toss the pasta in the sauce with a splash of its water. Top with cheese and parsley.", "seconds": 90, "after": ["cream", "pasta"] }
+    ]
+  },
+  {
+    "id": "chickpea-curry",
+    "title": "Chickpea and spinach curry",
+    "servings": 3,
+    "summary": "Mostly from the cupboard.",
+    "ingredients": [
+      { "name": "chickpeas", "amount": 400, "unit": "g", "note": "one tin, drained", "uses": ["chickpeas"] },
+      { "name": "spinach", "amount": 200, "unit": "g", "uses": ["spinach", "kale"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "garlic cloves", "amount": 3, "uses": ["garlic"] },
+      { "name": "chopped tomatoes", "amount": 400, "unit": "g", "uses": ["tinned tomatoes", "tomatoes"] },
+      { "name": "curry powder", "amount": 2, "unit": "tbsp", "uses": ["curry powder"] },
+      { "name": "coconut milk", "amount": 100, "unit": "ml", "uses": ["coconut milk", "yoghurt", "cream"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Finely chop the onion and garlic.", "seconds": 240 },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a wide pot over medium heat and cook the onion.", "seconds": 420, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft and golden." },
+      { "id": "spice", "title": "Spices", "say": "Stir in the garlic and curry powder for a minute. Add the tomatoes and chickpeas and bring to a simmer.", "seconds": 180, "after": ["soften"] },
+      { "id": "simmer", "title": "Curry", "say": "Let the curry simmer.", "seconds": 900, "handsOn": false, "timer": true, "after": ["spice"], "doneWhen": "The sauce is thick." },
+      { "id": "spinach", "title": "Spinach in", "say": "Stir in the spinach a handful at a time until it wilts, then the coconut milk. Taste it for salt.", "seconds": 180, "after": ["simmer"] },
+      { "id": "serve", "title": "Serve", "say": "Serve with rice or bread if you have some.", "seconds": 60, "after": ["spinach"] }
+    ]
+  },
+  {
+    "id": "roast-vegetables",
+    "title": "Roast vegetables with feta",
+    "servings": 3,
+    "summary": "Ten minutes of chopping. The oven does the rest.",
+    "ingredients": [
+      { "name": "peppers", "amount": 2, "uses": ["peppers"] },
+      { "name": "courgettes", "amount": 2, "uses": ["courgettes", "aubergine", "pumpkin", "sweet potatoes"] },
+      { "name": "onions", "amount": 2, "uses": ["onions"] },
+      { "name": "feta", "amount": 150, "unit": "g", "uses": ["feta", "mozzarella"] },
+      { "name": "tomatoes", "amount": 200, "unit": "g", "uses": ["tomatoes"], "optional": true },
+      { "name": "thyme", "uses": ["thyme", "rosemary"], "optional": true },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 200 degrees Celsius, or 400 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "chop", "title": "Chop", "say": "Cut all the vegetables into pieces the size of a walnut. Toss them on a large tray with the oil, herbs, salt and pepper.", "seconds": 600, "anytime": true },
+      { "id": "in", "title": "Tray in", "say": "Put the tray in the oven.", "seconds": 30, "after": ["preheat", "chop"] },
+      { "id": "roast", "title": "Vegetables", "say": "Let the vegetables roast.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["in"], "onDone": "Turn the vegetables over." },
+      { "id": "turn", "title": "Turn", "say": "Turn the vegetables and put the tray back in the oven.", "seconds": 60, "after": ["roast"] },
+      { "id": "roast2", "title": "Vegetables", "say": "Let them brown.", "seconds": 900, "handsOn": false, "timer": true, "after": ["turn"], "doneWhen": "The edges are dark and the middles are soft.", "onDone": "Take the tray out of the oven." },
+      { "id": "serve", "title": "Serve", "say": "Crumble the feta over the hot vegetables and serve.", "seconds": 60, "after": ["roast2"] }
+    ]
+  },
+  {
+    "id": "quesadillas",
+    "title": "Cheese quesadillas",
+    "servings": 2,
+    "summary": "Crisp, quick, and good for odds and ends.",
+    "ingredients": [
+      { "name": "tortillas", "amount": 4, "uses": ["tortillas"] },
+      { "name": "cheese", "amount": 150, "unit": "g", "note": "grated", "uses": ["cheese", "mozzarella"] },
+      { "name": "beans", "amount": 200, "unit": "g", "note": "drained", "uses": ["beans"], "optional": true },
+      { "name": "pepper", "amount": 1, "uses": ["peppers"], "optional": true },
+      { "name": "spring onions", "amount": 2, "uses": ["spring onions", "onions"], "optional": true },
+      { "name": "olive oil", "amount": 1, "unit": "tbsp", "uses": ["oil"] }
+    ],
+    "steps": [
+      { "id": "fill", "title": "Fill", "say": "Slice the pepper and onion thinly. Spread the cheese, beans, pepper and onion over half of each tortilla and fold them shut.", "seconds": 360 },
+      { "id": "hot", "title": "Heat the pan", "say": "Heat a little oil in a wide pan over medium heat.", "seconds": 60, "after": ["fill"] },
+      { "id": "one", "title": "First side", "say": "Lay two tortillas in the pan.", "seconds": 150, "after": ["hot"], "timer": true, "doneWhen": "The underside is golden and crisp.", "onDone": "Flip them.", "moreSeconds": 30 },
+      { "id": "two", "title": "Second side", "say": "Cook the other side.", "seconds": 120, "after": ["one"], "timer": true, "doneWhen": "The cheese has melted.", "onDone": "Take them out.", "moreSeconds": 30 },
+      { "id": "rest", "title": "Second pair", "say": "Cook the other two the same way, flipping them halfway.", "seconds": 270, "after": ["two"], "timer": true, "doneWhen": "Both sides are golden.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Let them cool for a minute, then cut them into wedges.", "seconds": 60, "after": ["rest"] }
+    ]
+  },
+  {
+    "id": "sausage-mash",
+    "title": "Sausages and mash",
+    "servings": 3,
+    "summary": "Two pans and an easy finish.",
+    "ingredients": [
+      { "name": "sausages", "amount": 6, "uses": ["sausages"] },
+      { "name": "potatoes", "amount": 800, "unit": "g", "uses": ["potatoes"] },
+      { "name": "butter", "amount": 40, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "milk", "amount": 100, "unit": "ml", "uses": ["milk", "cream"], "optional": true },
+      { "name": "onions", "amount": 2, "uses": ["onions"], "optional": true },
+      { "name": "mustard", "amount": 1, "unit": "tsp", "uses": ["mustard"], "optional": true },
+      { "name": "olive oil", "amount": 1, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "peel", "title": "Peel potatoes", "say": "Peel the potatoes and cut them into even chunks. Put them in a pot of cold salted water over high heat.", "seconds": 480 },
+      { "id": "boil", "title": "Potato water", "say": "Wait for the water to boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["peel"], "doneWhen": "The water is boiling.", "onDone": "Turn the potatoes down to a simmer." },
+      { "id": "potatoes", "title": "Potatoes", "say": "Let the potatoes simmer.", "seconds": 900, "handsOn": false, "timer": true, "after": ["boil"], "doneWhen": "A knife slides right through.", "onDone": "Drain the potatoes well." },
+      { "id": "slice", "title": "Slice onions", "say": "Slice the onions, if you're using them.", "seconds": 120, "anytime": true },
+      { "id": "sausages-in", "title": "Sausages on", "say": "Put the sausages in a pan with the oil over medium heat. Add the onions around them.", "seconds": 90, "after": ["slice"] },
+      { "id": "sausages", "title": "Sausages", "say": "Let the sausages cook. Turn them every few minutes.", "seconds": 1080, "handsOn": false, "timer": true, "after": ["sausages-in"], "doneWhen": "They are browned all over and read at least 74 degrees Celsius, or 165 Fahrenheit, in the middle.", "onDone": "Take the sausages off the heat.", "moreSeconds": 180 },
+      { "id": "mash", "title": "Mash", "say": "Mash the potatoes with the butter, milk, mustard, salt and pepper. Without milk, loosen them with a little hot water.", "seconds": 180, "after": ["potatoes"] },
+      { "id": "serve", "title": "Serve", "say": "Serve the sausages and onions on the mash.", "seconds": 60, "after": ["mash", "sausages"] }
+    ]
+  },
+  {
+    "id": "tuna-pasta",
+    "title": "Tuna pasta",
+    "servings": 2,
+    "summary": "A cupboard dinner in twenty minutes.",
+    "ingredients": [
+      { "name": "pasta", "amount": 200, "unit": "g", "uses": ["pasta"] },
+      { "name": "tinned tuna", "amount": 150, "unit": "g", "note": "drained", "uses": ["tinned tuna"] },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"] },
+      { "name": "lemon", "amount": 1, "uses": ["lemons"], "optional": true },
+      { "name": "chilli", "amount": 1, "uses": ["chillies"], "optional": true },
+      { "name": "parsley", "uses": ["parsley"], "optional": true },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "water", "title": "Water on", "say": "Put a large pot of salted water on high heat.", "seconds": 60 },
+      { "id": "boil", "title": "Pasta water", "say": "Wait for the water to boil.", "seconds": 600, "handsOn": false, "timer": true, "after": ["water"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "chop", "title": "Chop", "say": "Thinly slice the garlic, and the chilli if you have one. If you have a lemon, grate the peel and squeeze the juice.", "seconds": 240, "anytime": true },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Put the pasta in the boiling water and stir it once so it doesn't stick.", "seconds": 30, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite. The packet time is a good guide.", "onDone": "Save a cup of the water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "garlic", "title": "Garlic", "say": "Warm the oil and garlic in a wide pan over low heat.", "seconds": 120, "after": ["chop"], "timer": true, "doneWhen": "The garlic smells sweet and is only just golden.", "moreSeconds": 30 },
+      { "id": "tuna", "title": "Tuna in", "say": "Take the pan off the heat. Stir in the tuna, and the lemon and chilli if you have them.", "seconds": 60, "after": ["garlic"] },
+      { "id": "serve", "title": "Serve", "say": "Toss the pasta through the tuna with a splash of its water, salt and pepper. Top with parsley.", "seconds": 90, "after": ["tuna", "pasta"] }
+    ]
+  },
+  {
+    "id": "beef-chilli",
+    "title": "Beef and bean chilli",
+    "servings": 4,
+    "summary": "Gets better the longer you leave it.",
+    "ingredients": [
+      { "name": "minced beef", "amount": 500, "unit": "g", "uses": ["minced beef"] },
+      { "name": "beans", "amount": 400, "unit": "g", "note": "one tin, drained", "uses": ["beans"] },
+      { "name": "chopped tomatoes", "amount": 400, "unit": "g", "note": "tinned", "uses": ["tinned tomatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions"] },
+      { "name": "garlic cloves", "amount": 3, "uses": ["garlic"] },
+      { "name": "ground cumin", "amount": 2, "unit": "tsp", "uses": ["cumin"] },
+      { "name": "pepper", "amount": 1, "uses": ["peppers"], "optional": true },
+      { "name": "chilli", "amount": 1, "uses": ["chillies", "paprika"], "optional": true },
+      { "name": "long-grain rice", "amount": 300, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 600, "unit": "ml", "uses": ["water"] },
+      { "name": "olive oil", "amount": 1, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Chop the onion and pepper. Finely chop the garlic and chilli.", "seconds": 360 },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a large pot over medium heat and cook the onion and pepper.", "seconds": 420, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "brown", "title": "Beef", "say": "Turn the heat up, add the beef and break it up as it browns.", "seconds": 480, "after": ["soften"], "timer": true, "doneWhen": "No pink is left." },
+      { "id": "tomatoes", "title": "Everything in", "say": "Stir in the garlic, chilli and cumin for a minute. Add the tomatoes, beans, half a tin of water and some salt, and bring to a simmer.", "seconds": 240, "after": ["brown"] },
+      { "id": "simmer", "title": "Chilli", "say": "Let the chilli simmer. Stir it now and then.", "seconds": 1800, "handsOn": false, "timer": true, "after": ["tomatoes"], "doneWhen": "The sauce is thick and dark.", "onDone": "Turn off the heat under the chilli.", "moreSeconds": 300 },
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "serve", "title": "Serve", "say": "Taste the chilli for salt and serve it with the rice.", "seconds": 90, "after": ["simmer", "rice-rest"] }
+    ]
+  },
+  {
+    "id": "tomato-salad",
+    "title": "Tomato and cucumber salad",
+    "servings": 2,
+    "summary": "No cooking at all.",
+    "ingredients": [
+      { "name": "tomatoes", "amount": 300, "unit": "g", "uses": ["tomatoes"] },
+      { "name": "cucumber", "amount": 1, "uses": ["cucumber"] },
+      { "name": "feta", "amount": 100, "unit": "g", "uses": ["feta", "mozzarella"], "optional": true },
+      { "name": "onion", "amount": 1, "uses": ["onions", "spring onions"], "optional": true },
+      { "name": "olives", "amount": 50, "unit": "g", "uses": ["olives"], "optional": true },
+      { "name": "lemon", "amount": 1, "uses": ["lemons"], "optional": true },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Cut the tomatoes and cucumber into chunks and slice the onion as thinly as you can.", "seconds": 360 },
+      { "id": "dress", "title": "Dress", "say": "Toss them with the oil, a squeeze of lemon, salt and pepper.", "seconds": 60, "after": ["chop"] },
+      { "id": "stand", "title": "Salad", "say": "Let the salad stand so the juices come out.", "seconds": 300, "handsOn": false, "timer": true, "after": ["dress"] },
+      { "id": "serve", "title": "Serve", "say": "Top with feta and olives if you have them, and eat it with the juices.", "seconds": 60, "after": ["stand"] }
+    ]
+  },
+  {
+    "id": "pancakes",
+    "title": "Pancakes",
+    "servings": 2,
+    "summary": "Flour, milk and eggs. Sweet or salty on top.",
+    "ingredients": [
+      { "name": "flour", "amount": 125, "unit": "g", "uses": ["flour"] },
+      { "name": "milk", "amount": 300, "unit": "ml", "uses": ["milk"] },
+      { "name": "eggs", "amount": 2, "uses": ["eggs"] },
+      { "name": "butter", "amount": 20, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "lemon and sugar", "uses": ["lemons", "sugar", "honey"], "optional": true }
+    ],
+    "steps": [
+      { "id": "mix", "title": "Mix batter", "say": "Whisk the eggs into the flour with a pinch of salt, then add the milk a little at a time until it's smooth.", "seconds": 240 },
+      { "id": "rest", "title": "Batter", "say": "Let the batter rest.", "seconds": 600, "handsOn": false, "timer": true, "after": ["mix"] },
+      { "id": "hot", "title": "Heat the pan", "say": "Melt a little butter in a non-stick pan over medium-high heat.", "seconds": 60, "after": ["rest"] },
+      { "id": "first", "title": "First pancake", "say": "Pour in a thin layer of batter and swirl it around.", "seconds": 60, "after": ["hot"], "timer": true, "doneWhen": "The edges are lifting and the underside is golden.", "onDone": "Flip it, and give the other side half a minute.", "moreSeconds": 20 },
+      { "id": "others", "title": "The rest", "say": "Cook the remaining batter the same way. Add butter when the pan looks dry.", "seconds": 720, "after": ["first"] },
+      { "id": "serve", "title": "Serve", "say": "Stack them up and add lemon and sugar, or honey.", "seconds": 60, "after": ["others"] }
+    ]
+  },
+  {
+    "id": "carrot-soup",
+    "title": "Carrot and potato soup",
+    "servings": 4,
+    "summary": "Uses up carrots, needs almost nothing else.",
+    "ingredients": [
+      { "name": "carrots", "amount": 600, "unit": "g", "uses": ["carrots", "pumpkin"] },
+      { "name": "potatoes", "amount": 200, "unit": "g", "uses": ["potatoes", "sweet potatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions", "leeks"] },
+      { "name": "vegetable stock", "amount": 1000, "unit": "ml", "uses": ["stock", "water"] },
+      { "name": "ginger", "note": "a thumb-sized piece", "uses": ["ginger"], "optional": true },
+      { "name": "cream", "amount": 50, "unit": "ml", "uses": ["cream", "yoghurt", "sour cream"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Peel and chop the carrots, potatoes, onion and ginger into small pieces.", "seconds": 540 },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a large pot over medium heat and cook the onion.", "seconds": 360, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "stock", "title": "Stock in", "say": "Add the carrots, potatoes, ginger and stock. Bring to the boil, then turn down to a simmer and cover.", "seconds": 420, "after": ["soften"] },
+      { "id": "simmer", "title": "Soup", "say": "Let the soup simmer.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["stock"], "doneWhen": "The carrots crush easily against the side of the pot.", "onDone": "Take the soup off the heat.", "moreSeconds": 300 },
+      { "id": "finish", "title": "Finish", "say": "Blend the soup until smooth, taking care with the steam. Stir in the cream, taste it for salt, and serve.", "seconds": 240, "after": ["simmer"] }
+    ]
+  },
+  {
+    "id": "eggs-on-toast",
+    "title": "Fried eggs on toast",
+    "servings": 1,
+    "summary": "Three things and a pan.",
+    "ingredients": [
+      { "name": "eggs", "amount": 2, "uses": ["eggs"] },
+      { "name": "bread", "amount": 2, "unit": "slices", "uses": ["bread"] },
+      { "name": "butter", "amount": 15, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "tomato", "amount": 1, "uses": ["tomatoes"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "toast", "title": "Toast", "say": "Toast the bread. Slice the tomato if you have one.", "seconds": 150 },
+      { "id": "pan", "title": "Heat the pan", "say": "Heat the butter in a pan over medium heat.", "seconds": 60, "after": ["toast"] },
+      { "id": "eggs-in", "title": "Eggs in", "say": "Crack in the eggs, add a pinch of salt and turn the heat down a little.", "seconds": 30, "after": ["pan"] },
+      { "id": "fry", "title": "Eggs", "say": "Let the eggs fry.", "seconds": 180, "handsOn": false, "timer": true, "after": ["eggs-in"], "doneWhen": "The whites are set all the way through.", "onDone": "Take the pan off the heat.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Slide the eggs onto the toast and grind over some pepper.", "seconds": 30, "after": ["fry"] }
+    ]
+  },
+  {
+    "id": "vegetable-omelette",
+    "title": "Vegetable omelette",
+    "servings": 2,
+    "summary": "Takes nearly any vegetable that needs using up.",
+    "ingredients": [
+      { "name": "eggs", "amount": 4, "uses": ["eggs"] },
+      { "name": "vegetables", "amount": 250, "unit": "g", "mix": true, "uses": ["courgettes", "mushrooms", "peppers", "spinach", "tomatoes", "broccoli", "leeks", "asparagus", "spring onions", "kale", "peas", "green beans", "onions"] },
+      { "name": "cheese", "amount": 30, "unit": "g", "note": "grated", "uses": ["cheese", "feta", "mozzarella", "parmesan"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Cut the vegetables into small pieces.", "seconds": 240 },
+      { "id": "cook", "title": "Vegetables", "say": "Warm the oil in a non-stick pan over medium heat and cook the vegetables, stirring now and then.", "seconds": 420, "after": ["chop"], "timer": true, "doneWhen": "They are soft and the pan is nearly dry." },
+      { "id": "beat", "title": "Beat eggs", "say": "Beat the eggs with salt and pepper.", "seconds": 60, "after": ["cook"] },
+      { "id": "set", "title": "Eggs", "say": "Pour the eggs over the vegetables. Pull the edges to the middle as they set.", "seconds": 150, "after": ["beat"], "timer": true, "doneWhen": "There is no liquid egg left on top.", "onDone": "Scatter over the cheese if you have some.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Fold the omelette in half and slide it onto a plate.", "seconds": 30, "after": ["set"] }
+    ]
+  },
+  {
+    "id": "tomato-eggs",
+    "title": "Scrambled eggs with tomatoes",
+    "servings": 2,
+    "summary": "Soft eggs in a quick tomato sauce.",
+    "ingredients": [
+      { "name": "eggs", "amount": 4, "uses": ["eggs"] },
+      { "name": "tomatoes", "amount": 300, "unit": "g", "uses": ["tomatoes", "tinned tomatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions", "spring onions"], "optional": true },
+      { "name": "pepper", "amount": 1, "uses": ["peppers"], "optional": true },
+      { "name": "bread", "uses": ["bread", "tortillas"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Chop the tomatoes. Slice the onion and pepper thinly if you have them.", "seconds": 240 },
+      { "id": "soften", "title": "Tomatoes", "say": "Warm the oil in a wide pan over medium heat. Give the onion and pepper a few minutes first, then add the tomatoes.", "seconds": 540, "after": ["chop"], "timer": true, "doneWhen": "Most of the juice has cooked away." },
+      { "id": "beat", "title": "Beat eggs", "say": "Beat the eggs with a pinch of salt and pepper.", "seconds": 60, "after": ["soften"] },
+      { "id": "stir", "title": "Eggs", "say": "Turn the heat down, pour in the eggs and stir them slowly.", "seconds": 120, "after": ["beat"], "timer": true, "doneWhen": "The eggs are set, with no liquid left.", "onDone": "Take the pan off the heat.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Eat it right away, with bread if you have some.", "seconds": 30, "after": ["stir"] }
+    ]
+  },
+  {
+    "id": "garlic-pasta",
+    "title": "Garlic and oil pasta",
+    "servings": 2,
+    "summary": "Pasta, garlic, oil. Anything else is a bonus.",
+    "ingredients": [
+      { "name": "pasta", "amount": 200, "unit": "g", "uses": ["pasta"] },
+      { "name": "garlic cloves", "amount": 4, "uses": ["garlic"] },
+      { "name": "olive oil", "amount": 5, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "chilli", "amount": 1, "uses": ["chillies", "paprika"], "optional": true },
+      { "name": "parsley", "uses": ["parsley", "basil"], "optional": true },
+      { "name": "parmesan", "amount": 30, "unit": "g", "note": "grated", "uses": ["parmesan", "cheese"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "water", "title": "Water on", "say": "Put a large pot of salted water on high heat.", "seconds": 60 },
+      { "id": "boil", "title": "Pasta water", "say": "Wait for the water to boil.", "seconds": 600, "handsOn": false, "timer": true, "after": ["water"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Put the pasta in the boiling water and stir it once so it doesn't stick.", "seconds": 30, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite. The packet time is a good guide.", "onDone": "Save a cup of the water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "slice", "title": "Slice", "say": "Slice the garlic thinly, and the chilli if you have one.", "seconds": 180, "anytime": true },
+      { "id": "garlic", "title": "Garlic", "say": "Warm the oil with the garlic and chilli in a wide pan over low heat.", "seconds": 180, "after": ["slice"], "timer": true, "doneWhen": "The garlic smells sweet and is only just turning gold.", "onDone": "Take the pan off the heat.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Toss the pasta in the garlic oil with a splash of its water. Top with parmesan and parsley if you have them.", "seconds": 90, "after": ["garlic", "pasta"] }
+    ]
+  },
+  {
+    "id": "cheese-pasta",
+    "title": "Cheesy pasta",
+    "servings": 2,
+    "summary": "The sauce makes itself in the pot.",
+    "ingredients": [
+      { "name": "pasta", "amount": 200, "unit": "g", "uses": ["pasta"] },
+      { "name": "cheese", "amount": 100, "unit": "g", "uses": ["cheese", "parmesan", "feta"] },
+      { "name": "butter", "amount": 20, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "water", "title": "Water on", "say": "Put a large pot of salted water on high heat.", "seconds": 60 },
+      { "id": "boil", "title": "Pasta water", "say": "Wait for the water to boil.", "seconds": 600, "handsOn": false, "timer": true, "after": ["water"], "doneWhen": "The water is at a rolling boil." },
+      { "id": "pasta-in", "title": "Pasta in", "say": "Put the pasta in the boiling water and stir it once so it doesn't stick.", "seconds": 30, "after": ["boil"] },
+      { "id": "pasta", "title": "Pasta", "say": "Let the pasta boil.", "seconds": 540, "handsOn": false, "timer": true, "after": ["pasta-in"], "doneWhen": "The pasta is tender with a little bite. The packet time is a good guide.", "onDone": "Save a cup of the water, then drain the pasta.", "moreSeconds": 60 },
+      { "id": "grate", "title": "Grate cheese", "say": "Grate the cheese finely.", "seconds": 150, "anytime": true },
+      { "id": "sauce", "title": "Sauce", "say": "Put the pasta back in the pot off the heat. Stir in the butter, then the cheese a little at a time, with splashes of the water until it turns glossy.", "seconds": 120, "after": ["pasta", "grate"] },
+      { "id": "serve", "title": "Serve", "say": "Add plenty of pepper and eat it while it is hot.", "seconds": 30, "after": ["sauce"] }
+    ]
+  },
+  {
+    "id": "egg-rice",
+    "title": "Egg fried rice",
+    "servings": 2,
+    "summary": "Good with whatever small vegetables are around.",
+    "ingredients": [
+      { "name": "rice", "amount": 200, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 400, "unit": "ml", "uses": ["water"] },
+      { "name": "eggs", "amount": 3, "uses": ["eggs"] },
+      { "name": "onion", "amount": 1, "uses": ["onions", "spring onions", "leeks"] },
+      { "name": "carrot", "amount": 1, "uses": ["carrots", "peas", "peppers", "sweetcorn", "cabbage", "broccoli"], "optional": true },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"], "optional": true },
+      { "name": "soy sauce", "amount": 2, "unit": "tbsp", "uses": ["soy sauce"], "optional": true },
+      { "name": "vegetable oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "chop", "title": "Chop", "say": "Finely chop the onion, and the carrot and garlic if you have them.", "seconds": 300, "anytime": true },
+      { "id": "fry", "title": "Onion", "say": "Warm the oil in a wide pan over medium-high heat and cook what you chopped, stirring often.", "seconds": 360, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft and golden at the edges." },
+      { "id": "eggs", "title": "Eggs in", "say": "Beat the eggs. Push everything to one side, pour in the eggs and stir them until set.", "seconds": 120, "after": ["fry"] },
+      { "id": "toss", "title": "Rice in", "say": "Add the rice and keep turning it until everything is steaming hot. Season it with soy sauce or salt, and serve.", "seconds": 180, "after": ["eggs", "rice-rest"] }
+    ]
+  },
+  {
+    "id": "rice-beans",
+    "title": "Rice and beans",
+    "servings": 3,
+    "summary": "A whole meal from the cupboard.",
+    "ingredients": [
+      { "name": "rice", "amount": 250, "unit": "g", "uses": ["rice"] },
+      { "name": "water for the rice", "amount": 500, "unit": "ml", "uses": ["water"] },
+      { "name": "beans", "amount": 400, "unit": "g", "note": "one tin, drained", "uses": ["beans", "chickpeas"] },
+      { "name": "onion", "amount": 1, "uses": ["onions", "spring onions", "leeks"] },
+      { "name": "chopped tomatoes", "amount": 400, "unit": "g", "uses": ["tinned tomatoes", "tomatoes", "tomato paste"], "optional": true },
+      { "name": "garlic cloves", "amount": 2, "uses": ["garlic"], "optional": true },
+      { "name": "ground cumin", "amount": 1, "unit": "tsp", "uses": ["cumin", "paprika", "curry powder"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "rice-on", "title": "Rice on", "say": "Rinse the rice, then put it in a pot with the water and a pinch of salt. Bring it to the boil, cover it and turn the heat right down.", "seconds": 420 },
+      { "id": "rice", "title": "Rice", "say": "Leave the rice covered. Don't lift the lid.", "seconds": 720, "handsOn": false, "timer": true, "after": ["rice-on"], "doneWhen": "The water is all absorbed.", "onDone": "Turn off the heat and keep the lid on." },
+      { "id": "rice-rest", "title": "Rice resting", "say": "Let the rice steam off the heat.", "seconds": 420, "handsOn": false, "timer": true, "after": ["rice"] },
+      { "id": "chop", "title": "Chop", "say": "Chop the onion, and the garlic and tomatoes if they are fresh.", "seconds": 240 },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a wide pan over medium heat and cook the onion.", "seconds": 420, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "beans-in", "title": "Beans in", "say": "Stir in the garlic and cumin if you have them, then the beans and tomatoes. Without tomatoes, add a small cup of water. Season with salt and bring it to a gentle bubble.", "seconds": 180, "after": ["soften"] },
+      { "id": "simmer", "title": "Beans", "say": "Let the beans simmer.", "seconds": 600, "handsOn": false, "timer": true, "after": ["beans-in"], "doneWhen": "The sauce is thick.", "onDone": "Turn off the heat under the beans." },
+      { "id": "serve", "title": "Serve", "say": "Fluff the rice and spoon the beans over it.", "seconds": 60, "after": ["simmer", "rice-rest"] }
+    ]
+  },
+  {
+    "id": "vegetable-soup",
+    "title": "Clear-out vegetable soup",
+    "servings": 4,
+    "summary": "For the odds and ends in the vegetable drawer.",
+    "ingredients": [
+      { "name": "potatoes", "amount": 400, "unit": "g", "uses": ["potatoes", "sweet potatoes"] },
+      { "name": "onion", "amount": 1, "uses": ["onions", "leeks", "spring onions"] },
+      { "name": "other vegetables", "amount": 400, "unit": "g", "mix": true, "uses": ["courgettes", "cabbage", "carrots", "celery", "tomatoes", "pumpkin", "cauliflower", "broccoli", "green beans", "peas", "kale", "spinach", "peppers", "tinned tomatoes"] },
+      { "name": "vegetable stock", "amount": 1200, "unit": "ml", "uses": ["stock", "water"] },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "chop", "title": "Chop", "say": "Chop the onion. Cut the potatoes and the other vegetables into small pieces.", "seconds": 600 },
+      { "id": "soften", "title": "Onion", "say": "Warm the oil in a large pot over medium heat and cook the onion.", "seconds": 360, "after": ["chop"], "timer": true, "doneWhen": "The onion is soft." },
+      { "id": "stock", "title": "Everything in", "say": "Add the potatoes, the other vegetables, the stock and some salt. Bring it to the boil, then turn it down to a simmer and half cover the pot.", "seconds": 420, "after": ["soften"] },
+      { "id": "simmer", "title": "Soup", "say": "Let the soup simmer.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["stock"], "doneWhen": "The potatoes are soft all the way through.", "onDone": "Take the soup off the heat." },
+      { "id": "finish", "title": "Finish", "say": "Crush a few potatoes against the side of the pot to thicken it. Taste it for salt and pepper, and serve.", "seconds": 120, "after": ["simmer"] }
+    ]
+  },
+  {
+    "id": "roast-potatoes",
+    "title": "Crispy tray potatoes",
+    "servings": 3,
+    "summary": "Potatoes, and any firm vegetable you want to add.",
+    "ingredients": [
+      { "name": "potatoes", "amount": 800, "unit": "g", "uses": ["potatoes", "sweet potatoes"] },
+      { "name": "other vegetables", "amount": 300, "unit": "g", "mix": true, "uses": ["peppers", "onions", "carrots", "pumpkin", "cauliflower", "beetroot", "aubergine"], "optional": true },
+      { "name": "yoghurt", "amount": 100, "unit": "g", "uses": ["yoghurt", "sour cream"], "optional": true },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 220 degrees Celsius, or 425 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "cut", "title": "Cut", "say": "Cut the potatoes into pieces the size of a walnut, and any other vegetables a little larger. Toss them on a large tray with the oil, salt and pepper.", "seconds": 480, "anytime": true },
+      { "id": "in", "title": "Tray in", "say": "Put the tray in the oven.", "seconds": 30, "after": ["preheat", "cut"] },
+      { "id": "roast", "title": "Potatoes", "say": "Let the potatoes roast.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["in"] },
+      { "id": "turn", "title": "Turn", "say": "Turn everything over and put the tray back in the oven.", "seconds": 60, "after": ["roast"] },
+      { "id": "roast2", "title": "Potatoes", "say": "Let them crisp up.", "seconds": 1200, "handsOn": false, "timer": true, "after": ["turn"], "doneWhen": "The edges are crisp and a knife slides right through.", "onDone": "Take the tray out of the oven." },
+      { "id": "serve", "title": "Serve", "say": "Serve them hot, with yoghurt to dip if you have some.", "seconds": 60, "after": ["roast2"] }
+    ]
+  },
+  {
+    "id": "chicken-potatoes",
+    "title": "Roast chicken and potatoes",
+    "servings": 2,
+    "summary": "Everything cooks on one tray.",
+    "ingredients": [
+      { "name": "chicken thighs", "amount": 4, "note": "bone in, skin on", "uses": ["chicken"] },
+      { "name": "potatoes", "amount": 600, "unit": "g", "uses": ["potatoes", "sweet potatoes"] },
+      { "name": "onions", "amount": 2, "uses": ["onions", "leeks"], "optional": true },
+      { "name": "garlic cloves", "amount": 4, "uses": ["garlic"], "optional": true },
+      { "name": "lemon", "amount": 1, "uses": ["lemons"], "optional": true },
+      { "name": "olive oil", "amount": 3, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 200 degrees Celsius, or 400 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "cut", "title": "Cut", "say": "Cut the potatoes into pieces the size of a walnut and the onions into wedges. Toss them on a large tray with the oil, whole garlic cloves, salt and pepper.", "seconds": 420, "anytime": true },
+      { "id": "season", "title": "Season chicken", "say": "Pat the chicken dry, season it and lay it skin side up on the potatoes. Wash your hands.", "seconds": 180, "after": ["cut"] },
+      { "id": "in", "title": "Tray in", "say": "Put the tray in the oven.", "seconds": 30, "after": ["preheat", "season"] },
+      { "id": "roast", "title": "Chicken", "say": "Let the chicken roast.", "seconds": 2700, "handsOn": false, "timer": true, "after": ["in"], "doneWhen": "The thickest part, away from the bone, reads at least 74 degrees Celsius, or 165 Fahrenheit, and the potatoes are soft.", "onDone": "Take the tray out of the oven.", "moreSeconds": 300 },
+      { "id": "rest", "title": "Chicken resting", "say": "Let the chicken rest.", "seconds": 300, "handsOn": false, "timer": true, "after": ["roast"] },
+      { "id": "serve", "title": "Serve", "say": "Serve it with the juices from the tray, and a squeeze of lemon if you have one.", "seconds": 60, "after": ["rest"] }
+    ]
+  },
+  {
+    "id": "sausage-tray",
+    "title": "Sausage and potato tray",
+    "servings": 3,
+    "summary": "Ten minutes of work, then the oven takes over.",
+    "ingredients": [
+      { "name": "sausages", "amount": 6, "uses": ["sausages"] },
+      { "name": "potatoes", "amount": 700, "unit": "g", "uses": ["potatoes", "sweet potatoes"] },
+      { "name": "onions", "amount": 2, "uses": ["onions", "peppers", "leeks"], "optional": true },
+      { "name": "mustard", "amount": 1, "unit": "tbsp", "uses": ["mustard"], "optional": true },
+      { "name": "olive oil", "amount": 2, "unit": "tbsp", "uses": ["oil"] },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "oven", "title": "Oven on", "say": "Heat the oven to 200 degrees Celsius, or 400 Fahrenheit.", "seconds": 30 },
+      { "id": "preheat", "title": "Oven", "say": "Let the oven heat up.", "seconds": 720, "handsOn": false, "timer": true, "after": ["oven"], "doneWhen": "The oven is up to temperature." },
+      { "id": "cut", "title": "Cut", "say": "Cut the potatoes into pieces the size of a walnut and the onions into wedges. Toss them on a large tray with the oil, salt and pepper.", "seconds": 420, "anytime": true },
+      { "id": "in", "title": "Potatoes in", "say": "Put the tray in the oven.", "seconds": 30, "after": ["preheat", "cut"] },
+      { "id": "roast", "title": "Potatoes", "say": "Let the potatoes roast on their own first.", "seconds": 900, "handsOn": false, "timer": true, "after": ["in"] },
+      { "id": "sausages-in", "title": "Sausages in", "say": "Turn the potatoes, lay the sausages on top and put the tray back in the oven. Wash your hands.", "seconds": 120, "after": ["roast"] },
+      { "id": "roast2", "title": "Sausages", "say": "Let the sausages roast with the potatoes.", "seconds": 1500, "handsOn": false, "timer": true, "after": ["sausages-in"], "doneWhen": "The sausages are browned and read at least 74 degrees Celsius, or 165 Fahrenheit, in the middle.", "onDone": "Take the tray out of the oven.", "moreSeconds": 300 },
+      { "id": "serve", "title": "Serve", "say": "Serve it straight from the tray, with mustard if you like.", "seconds": 60, "after": ["roast2"] }
+    ]
+  },
+  {
+    "id": "cheese-toasties",
+    "title": "Toasted cheese sandwiches",
+    "servings": 2,
+    "summary": "Crisp outside, melted inside.",
+    "ingredients": [
+      { "name": "bread", "amount": 4, "unit": "slices", "uses": ["bread"] },
+      { "name": "cheese", "amount": 100, "unit": "g", "uses": ["cheese", "mozzarella"] },
+      { "name": "butter", "amount": 20, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "tomato", "amount": 1, "uses": ["tomatoes"], "optional": true },
+      { "name": "ham", "amount": 2, "unit": "slices", "uses": ["ham"], "optional": true },
+      { "name": "salt and pepper", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "fill", "title": "Fill", "say": "Slice the cheese and lay it between the bread, with thin slices of tomato or ham if you have them. Spread the butter on the outsides.", "seconds": 240 },
+      { "id": "hot", "title": "Heat the pan", "say": "Put a wide pan over medium-low heat.", "seconds": 60, "after": ["fill"] },
+      { "id": "one", "title": "First side", "say": "Lay the sandwiches in the pan and press them down gently.", "seconds": 210, "after": ["hot"], "timer": true, "doneWhen": "The underside is golden.", "onDone": "Flip them.", "moreSeconds": 30 },
+      { "id": "two", "title": "Second side", "say": "Cook the other side.", "seconds": 180, "after": ["one"], "timer": true, "doneWhen": "It is golden and the cheese has melted.", "onDone": "Take them out.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Let them cool for a minute, then cut them in half.", "seconds": 60, "after": ["two"] }
+    ]
+  },
+  {
+    "id": "french-toast",
+    "title": "French toast",
+    "servings": 2,
+    "summary": "The best use for bread that is going stale.",
+    "ingredients": [
+      { "name": "bread", "amount": 4, "unit": "slices", "uses": ["bread"] },
+      { "name": "eggs", "amount": 2, "uses": ["eggs"] },
+      { "name": "milk", "amount": 100, "unit": "ml", "uses": ["milk", "cream"] },
+      { "name": "butter", "amount": 20, "unit": "g", "uses": ["butter", "oil"] },
+      { "name": "sugar", "amount": 1, "unit": "tbsp", "uses": ["sugar", "honey"], "optional": true },
+      { "name": "banana", "amount": 1, "uses": ["bananas", "strawberries", "blueberries", "apples", "pears"], "optional": true },
+      { "name": "salt", "uses": ["salt"] }
+    ],
+    "steps": [
+      { "id": "mix", "title": "Mix", "say": "Beat the eggs with the milk and a pinch of salt in a wide dish.", "seconds": 90 },
+      { "id": "soak", "title": "Soak", "say": "Lay the bread in the egg and turn it over until it has soaked most of it up.", "seconds": 120, "after": ["mix"] },
+      { "id": "hot", "title": "Heat the pan", "say": "Heat the butter in a wide pan over medium heat.", "seconds": 60, "after": ["soak"] },
+      { "id": "one", "title": "First side", "say": "Lay the bread in the pan.", "seconds": 180, "after": ["hot"], "timer": true, "doneWhen": "The underside is golden.", "onDone": "Flip it.", "moreSeconds": 30 },
+      { "id": "two", "title": "Second side", "say": "Cook the other side.", "seconds": 180, "after": ["one"], "timer": true, "doneWhen": "It is golden and no wet egg shows at the edges.", "onDone": "Take it out.", "moreSeconds": 30 },
+      { "id": "serve", "title": "Serve", "say": "Sprinkle over the sugar, and add slices of banana if you have one.", "seconds": 60, "after": ["two"] }
+    ]
+  }
+]

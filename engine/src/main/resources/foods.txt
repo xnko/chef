@@ -1,0 +1,113 @@
+# Every food the app knows. "name: other words for it". The name is what the app shows and what
+# recipes refer to. "Not ingredients" are recognised so that "orange juice" isn't taken for oranges.
+# A star marks the basics: cheap, and sold in nearly every shop, however small. Chef only ever
+# suggests buying these.
+
+[Vegetables]
+tomatoes*: cherry tomatoes, plum tomatoes, vine tomatoes, grape tomatoes
+onions*: red onion, white onion, yellow onion, brown onion, shallot
+garlic*: garlic clove, garlic bulb, garlic head
+potatoes*: small potatoes, baby potatoes, new potatoes
+sweet potatoes: yam
+carrots*: baby carrots
+peppers: bell pepper, sweet pepper, red pepper, green pepper, yellow pepper, orange pepper, capsicum
+chillies: chili, chilli, chile, chili pepper, chilli pepper, hot pepper, jalapeno
+courgettes: zucchini
+aubergine: eggplant
+cucumber
+celery
+broccoli
+cauliflower
+cabbage: red cabbage, white cabbage, savoy cabbage
+spinach: baby spinach
+kale
+lettuce: salad leaves, salad greens, romaine, rocket, arugula
+mushrooms: button mushroom, chestnut mushroom
+green beans: string beans, french beans
+peas: frozen peas, green peas
+sweetcorn: corn, corn cob, corn on the cob
+leeks
+spring onions: scallion, green onion
+avocado
+beetroot: beet
+pumpkin: butternut squash, squash
+asparagus
+ginger: ginger root, fresh ginger
+radishes
+
+[Fruit]
+lemons*
+limes
+oranges: mandarin, tangerine, clementine
+apples*
+bananas*
+grapes: green grapes, red grapes
+strawberries
+blueberries
+pears
+
+[Meat and fish]
+chicken: chicken breast, chicken thigh, chicken leg, chicken drumstick, chicken wing, raw chicken
+minced beef: ground beef, minced meat, ground meat, beef mince, mince, minced pork, ground pork
+beef: steak, beef steak
+pork: pork chop, pork loin
+bacon: pancetta, lardons
+ham
+sausages: sausage link, chorizo
+salmon: salmon fillet, salmon steak
+white fish: cod, haddock, fish fillet
+prawns: shrimp
+tinned tuna*: canned tuna, tuna
+
+[Dairy and eggs]
+eggs*: brown eggs, white eggs
+milk*
+butter*
+cheese*: cheddar, gouda, swiss cheese, block of cheese, cheese slices
+parmesan: parmigiano, pecorino, grana padano
+mozzarella
+feta: feta cheese
+cream: heavy cream, double cream, whipping cream, single cream
+yoghurt*: yogurt, plain yogurt, greek yogurt, natural yoghurt
+sour cream: creme fraiche
+tofu
+
+[Cupboard]
+pasta*: spaghetti, penne, fusilli, macaroni, noodles, linguine, tagliatelle
+rice*: white rice, long-grain rice, basmati rice, brown rice
+bread*: loaf, baguette, toast, sliced bread, bread roll
+tortillas: tortilla wrap, wrap
+tinned tomatoes*: chopped tomatoes, canned tomatoes, crushed tomatoes, passata, tomato sauce
+tomato paste*: tomato puree
+chickpeas: garbanzo beans
+beans*: kidney beans, black beans, white beans, cannellini beans, baked beans
+red lentils: lentils
+stock*: vegetable stock, chicken stock, stock cube, broth, bouillon
+coconut milk
+flour*
+sugar*
+honey
+soy sauce
+mustard
+olives: green olives, black olives
+peanuts
+curry powder: curry paste
+cumin: ground cumin
+paprika: smoked paprika
+
+[Herbs]
+parsley
+basil
+coriander: cilantro
+dill
+thyme
+rosemary
+
+[Always at home]
+salt
+black pepper: ground pepper
+oil: olive oil, vegetable oil, sunflower oil, cooking oil
+water
+
+[Not ingredients]
+-: orange juice, apple juice, juice, soda, soft drink, lemonade, water bottle, bottled water, mineral water, sparkling water, wine, beer, peanut butter, ice cream, almond milk, garlic bread, potato chips, potato crisps, chips, fruit yogurt, tomato plant, egg carton, milk carton

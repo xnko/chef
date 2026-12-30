@@ -1,6 +1,6 @@
-<img src="img/banner.png" alt="Chef: cook what you already have">
+<img src="docs/img/banner.png" alt="Chef: cook what you already have">
 
-**Chef is a free Android app that helps you cook with what's in your kitchen.** Take a photo of your food, pick a dish you can make with it, and cook along step by step.
+**Chef is a free, open-source Android app that helps you cook with what's in your kitchen.** Take a photo of your food, pick a dish you can make with it, and cook along step by step.
 
 **No account. No subscription. Completely offline.**
 
@@ -10,7 +10,7 @@
 
 | | | | |
 |:-:|:-:|:-:|:-:|
-| <img src="img/1-photo.png" alt="A photo of tomatoes, garlic and peppers, and the list Chef made from it"> | <img src="img/2-dishes.png" alt="Dishes that need nothing from the shop come first"> | <img src="img/3-cooking.png" alt="One cooking step with a large countdown"> | <img src="img/4-timers.png" alt="Rice and chicken timers running together"> |
+| <img src="docs/img/1-photo.png" alt="A photo of tomatoes, garlic and peppers, and the list Chef made from it"> | <img src="docs/img/2-dishes.png" alt="Dishes that need nothing from the shop come first"> | <img src="docs/img/3-cooking.png" alt="One cooking step with a large countdown"> | <img src="docs/img/4-timers.png" alt="Rice and chicken timers running together"> |
 
 ## What it does
 
@@ -22,7 +22,7 @@
 
 ## No account, no subscription, completely offline
 
-There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](https://xnko.github.io/chef/privacy.html).
+There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. You don't have to take our word for it: [the permissions](app/src/main/AndroidManifest.xml) and all the code are here. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](https://xnko.github.io/chef/privacy.html).
 
 ## How to install
 
@@ -45,12 +45,24 @@ To update, install the new version over the old one. Chef never goes online, so 
 
 Something wrong, or a dish you miss? [Tell us here](../../issues). Please say which phone you have.
 
+## Take part
+
+Chef is written in Kotlin with Jetpack Compose. [DEVELOPING.md](DEVELOPING.md) explains how to build it, how the code is laid out and how to add a recipe, which is mostly a matter of editing [one file](engine/src/main/resources/recipes.json). Pull requests are welcome.
+
+    git clone https://github.com/xnko/chef.git
+    cd chef
+    ./gradlew :engine:test
+
 ## Made with
 
-- [LFM2.5-VL-450M](https://huggingface.co/LiquidAI/LFM2.5-VL-450M) by Liquid AI reads the photos ([licence](licences/photo-model.txt))
-- [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) by Google runs the model ([notices](licences/model-runtime.txt))
-- AndroidX, Jetpack Compose and Kotlin ([licence](licences/libraries.txt))
-- Gabarito and Figtree typefaces ([licence](licences/typefaces.txt))
+- [LFM2.5-VL-450M](https://huggingface.co/LiquidAI/LFM2.5-VL-450M) by Liquid AI reads the photos ([licence](models/vision-LICENSE.txt))
+- [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) by Google runs the model ([notices](app/src/main/assets/litert-NOTICES.txt))
+- AndroidX, Jetpack Compose and Kotlin ([licence](app/src/main/assets/apache-LICENSE.txt))
+- Gabarito and Figtree typefaces ([licence](app/src/main/assets/fonts-LICENSE.txt))
 - The food photo in the pictures is by Geo Darwin, in the public domain (CC0)
 
-Chef is free to use and to pass on unchanged. The source code isn't public.
+## Licence
+
+Chef's code, recipes and drawings are under the [MIT licence](LICENSE): use, change and share them as you like, and keep the copyright notice.
+
+The parts listed under "Made with" keep their own licences. The one to know about is the photo model, which the app contains: its licence doesn't cover commercial use by companies with a yearly revenue of 10 million dollars or more.
