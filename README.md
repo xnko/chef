@@ -22,7 +22,7 @@
 
 ## No account, no subscription, completely offline
 
-There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](privacy.html).
+There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](https://xnko.github.io/chef/privacy.html).
 
 ## How to install
 
