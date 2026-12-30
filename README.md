@@ -6,6 +6,8 @@
 
 ### [Download Chef for Android](../../releases/latest/download/Chef.apk)
 
+Website: [offlinechef.pages.dev](https://offlinechef.pages.dev)
+
 450 MB. Android 12 or newer, on a phone with a 64-bit ARM processor, which nearly all recent phones have. See [how to install](#how-to-install).
 
 | | | | |
@@ -22,7 +24,7 @@
 
 ## No account, no subscription, completely offline
 
-There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. You don't have to take our word for it: [the permissions](app/src/main/AndroidManifest.xml) and all the code are here. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](https://xnko.github.io/chef/privacy.html).
+There is nothing to sign up for and nothing to pay. After the download, Chef never uses the internet: it has no internet permission, so your photos and your list stay on your phone. There is no advertising and no tracking. You don't have to take our word for it: [the permissions](app/src/main/AndroidManifest.xml) and all the code are here. A small AI model inside the app reads the photos, which is why the download is large. More in the [privacy page](https://offlinechef.pages.dev/privacy.html).
 
 ## How to install
 

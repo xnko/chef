@@ -38,7 +38,7 @@ in `Vision.kt`. `lab/` runs a model on photos on this PC. It needs Java 25.
 
 - `engine/`: plain Kotlin, no Android. `Planner` decides when each step should start, `Cook` holds
   the rules of a session, `Suggest` picks dishes, `Foods` turns the model's words into known foods.
-- `docs/`: the website.
+- `docs/`: the website, uploaded by hand to Cloudflare Pages (`wrangler pages deploy docs --project-name offlinechef --branch main`).
 - `app/`: `Larder` keeps the ingredients, `Vision` reads photos, `Kitchen` keeps the session, `Alarms` hands timers to the system alarm clock,
   `CookService` does the talking and the live countdown, and the rest is screens.
 
